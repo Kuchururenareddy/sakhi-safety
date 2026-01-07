@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Sakhi",
+    "slug": "sakhi-demo",
+    "version": "1.0.0",
+    "android": {
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION", 
+        "FOREGROUND_SERVICE",
+        "RECORD_AUDIO",
+        "SEND_SMS"
+      ],
+      "package": "com.yourname.sakhi"
+    },
+    "ios": {
+      "infoPlist": {
+        "UIBackgroundModes": ["location", "audio"]
+      }
+    }
+  }
+}
